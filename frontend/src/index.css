@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+  height: 60px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: white;
+  height: 100vh;
+  border-right: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+/* Main layout */
+.layout {
+  display: flex;
+}
+
+/* Home videos grid */
+.home-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Video card */
+.video-card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+.video-card:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}
+.video-player {
+  width: 100%;
+  max-height: 500px;
+}
+
+/* When fullscreen rotate properly */
+.video-player:fullscreen,
+.video-player:-webkit-full-screen,
+.video-player:-ms-fullscreen {
+  transform: rotate(90deg);
+  transform-origin: center center;
+  width: 100vh;
+  height: 100vw;
+}
+
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 25px;
+}
+
+.video-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.video-thumbnail {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background: black;
+}
+
+.video-card h4 {
+  padding: 12px;
+  font-size: 16px;
+  color: #111;
+}
